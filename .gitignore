@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Data
+data/
+
+# Models
+models/*.joblib
+
+# Notebooks (optional)
+notebooks/
+
+# OS
+.DS_Store
